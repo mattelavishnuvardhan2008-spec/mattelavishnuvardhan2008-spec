@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=3B82F6&center=true&vCenter=true&width=750&lines=I+build+production-grade+web+products+%E2%9A%A1;Crafting+with+AI+-+workflows+%2B+CLAUDE;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase+%C2%B7+Tailwind" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=3B82F6&center=true&vCenter=true&width=750&lines=I+build+production-grade+web+products+%E2%9A%A1;Crafting+with+AI+-+workflows+%2B+CLAUDE+%26+DEEPSEEK;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase+%C2%B7+Tailwind" />
 </p>
 
 <p align="center">
@@ -79,8 +79,11 @@ const vishnu = {
 
 <img src="https://img.shields.io/badge/CLAUDE-CC785C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/POWERED%20BY%20ANTHROPIC-000000?style=for-the-badge" />
+<br>
+<img src="https://img.shields.io/badge/DEEPSEEK-4D6BFE?style=for-the-badge" />
+<img src="https://img.shields.io/badge/POWERED%20BY%20HIGH--FLYER-000000?style=for-the-badge" />
 
-> I Make faster moves by pairing with **Claude ** as a development partner for re-enforcing, architecture decisions, code review, and prototyping.
+> I make faster moves by pairing with **Claude** and **DeepSeek** as development partners for reinforcing architecture decisions, code review, and prototyping.
 
 ---
 
@@ -95,11 +98,11 @@ My personal portfolio site.
 </details>
 
 <details open>
-<summary><b>💻 My Second Repository 2026</b></summary>
+<summary><b>💻 Vishnu Alpha — Class Code Project</b></summary>
 <br>
-Another one of my projects.
+My class code project deployed on Vercel.
 <br><br>
-<a href="https://github.com/mattelavishnuvardhan2008-spec/Mysecondrepository2026"><img src="https://img.shields.io/badge/VIEW%20REPO-black?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://vishnu-alpha.vercel.app/"><img src="https://img.shields.io/badge/VIEW%20PROJECT-black?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </details>
 
 ---
